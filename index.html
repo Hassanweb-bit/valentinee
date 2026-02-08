@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<title>For Irene Joy ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle at top,#ff9ecb,#ff6fa5,#ff3f87);
+font-family:'Poppins',sans-serif;
+overflow:hidden;
+text-align:center;
+color:white;
+}
+
+/* Name glow */
+.name{
+font-family:'Great Vibes',cursive;
+font-size:60px;
+margin-bottom:10px;
+text-shadow:0 0 10px white,0 0 25px pink,0 0 40px #ff4da6;
+animation:fade 2s ease-in-out infinite alternate;
+}
+
+@keyframes fade{
+from{opacity:0.7;}
+to{opacity:1;}
+}
+
+h1{
+font-size:34px;
+margin:0;
+text-shadow:0 0 15px rgba(255,255,255,0.9);
+}
+
+p{
+font-size:20px;
+margin-top:10px;
+}
+
+/* floating hearts */
+.heart{
+position:absolute;
+width:18px;
+height:18px;
+background:#ff2d75;
+transform:rotate(45deg);
+animation:float 7s infinite;
+opacity:0.8;
+}
+
+.heart:before,.heart:after{
+content:'';
+position:absolute;
+width:18px;
+height:18px;
+background:#ff2d75;
+border-radius:50%;
+}
+
+.heart:before{top:-9px;left:0;}
+.heart:after{left:-9px;top:0;}
+
+@keyframes float{
+0%{transform:translateY(0) rotate(45deg);opacity:0;}
+40%{opacity:1;}
+100%{transform:translateY(-110vh) rotate(45deg);opacity:0;}
+}
+
+button{
+margin-top:25px;
+padding:14px 34px;
+border:none;
+border-radius:40px;
+background:white;
+color:#ff2d75;
+font-size:19px;
+cursor:pointer;
+box-shadow:0 0 20px pink;
+transition:0.3s;
+font-weight:500;
+}
+
+button:hover{
+transform:scale(1.12);
+background:#ffe6f0;
+}
+</style>
+
+</head>
+
+<body>
+
+<div>
+<div class="name">Irene Joy 💖</div>
+<h1>Will you be my Valentine my love?</h1>
+<p>For the rest of my life... 🫀❤️</p>
+<button onclick="love()">YES ❤️</button>
+</div>
+
+<script>
+function love(){
+alert("You just made me the happiest man alive, Irene 💕");
+}
+
+for(let i=0;i<70;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
